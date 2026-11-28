@@ -1,6 +1,6 @@
 Package {
     name: "plot",
-    version: "0.1.0",
+    version: "0.1.1",
     nabi_version: "0.1.0",
     toolchain: "0.1",
     description: "Scientific plotting to SVG, PNG and the terminal: line, scatter, bar, histogram, box, violin, heatmap, contour and more, with nice ticks, colormaps and themes",

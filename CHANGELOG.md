@@ -2,7 +2,13 @@
 
 All notable changes to this package. Versions follow semver, independent of the Nabi toolchain.
 
-## 0.1.0 (unreleased)
+## 0.1.1 (2026-11-29)
+
+- The docs say equal figures give equal SVG bytes on one platform: the
+  platform's math library can differ in the last bit, and that can move
+  a tick or a rounded coordinate on another.
+
+## 0.1.0 (2026-11-22)
 
 First release.
 
