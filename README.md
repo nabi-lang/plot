@@ -20,7 +20,7 @@ docs site.
 nabi add plot
 ```
 
-Needs Nabi 0.1 or later. No C libraries and no fonts on the system: every
+Needs Nabi 0.2 or later. No C libraries and no fonts on the system: every
 target works, wasm included.
 
 ## Usage
